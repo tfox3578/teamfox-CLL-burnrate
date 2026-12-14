@@ -1,6 +1,6 @@
 # Changelog
 
-Version format: v[DD][MM].[YYYY] (day, month, year). The build checksum is stamped automatically by GitHub on every push.
+Version format: v[DD][MM].[YYYY] (day, month, year). The build checksum is a SHA-256 of the app files, computed when the app loads.
 
 ## v1212.2026
 - App icon (SERVPRO orange #FF6600, charcoal): home-screen icons for iPhone / iPad, browser tab icons, install manifest so it opens full-screen like an app

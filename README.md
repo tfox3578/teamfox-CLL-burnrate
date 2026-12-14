@@ -40,7 +40,7 @@ Lines keep the rate they were added at. To move an older estimate to new prices,
 ## Releasing an app update
 1. Change `APP_VERSION` in `version.js` to today's date as v[DD][MM].[YYYY] (12 Dec 2026 = `v1212.2026`).
 2. Add an entry at the top of `CHANGELOG.md`.
-3. Commit and push to `main`. GitHub Actions stamps the build checksum and publishes the site. Version and build show at the bottom of every screen.
+3. Commit and push to `main`. GitHub Pages (Deploy from a branch: main, root) republishes within a minute or two. The build checksum is worked out from the app files when it loads, so it changes with every update. Version and build show at the bottom of every screen.
 
 ## Files
 | File | What it is |
@@ -51,7 +51,6 @@ Lines keep the rate they were added at. To move an older estimate to new prices,
 | `rates.js` | Price sheets by year (labor, consumables, equipment, per diem) |
 | `version.js` | Version number and build checksum |
 | `vendor/xlsx.full.min.js` | Excel import/export library (SheetJS, Apache 2.0) |
-| `.github/workflows/pages.yml` | Publishes to GitHub Pages and stamps the checksum |
 
 ## How costs are calculated
 - Labor: crew x days x (hours x rate + OT hours x 1.5 x rate). Premium column when premium is on. Mitigation labor adds the small tools allowance %.
