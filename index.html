@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Burn Rate Estimator | Commercial Large Loss T&amp;M</title>
+<meta name="claude:search" content="A time and material estimating tool for commercial water damage and large loss projects. Users set a duration, add labor, equipment, consumables, subcontract and per diem items from a yearly price sheet, and get a client-ready estimate with totals by schedule. Dark header, orange accent, card layout with a live totals panel.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="icons/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="152x152" href="icons/icon-152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="icons/icon-167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#FF6600">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Burn Rate">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand" data-act="home" title="All estimates">
+    <img class="flame" src="icons/icon.svg" alt="">
+    <div><b>Burn Rate Estimator</b><small>Commercial Large Loss T&amp;M</small></div>
+  </div>
+  <div id="projectSwitch" class="project-switch"></div>
+</header>
+<nav id="tabs" class="tabs"></nav>
+<main id="view"></main>
+<div id="modal" class="modal hidden"></div>
+<div id="toast" class="toast"></div>
+<footer class="foot"><span id="ver"></span> · Designed and maintained by Tyler Fox · tfox@servproteamfox.com</footer>
+<script src="version.js"></script>
+<script src="rates.js"></script>
+<script src="vendor/xlsx.full.min.js"></script>
+<script>if(!window.XLSX)document.write('<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"><\/script>')</script>
+<script src="app.js"></script>
+</body>
+</html>
